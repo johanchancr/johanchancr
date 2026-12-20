@@ -6,7 +6,7 @@
 
 <p align="center">
   <img height="40" src="https://img.shields.io/badge/Based%20in-Costa%20Rica-2b0a14?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-  <img height="40" src="https://img.shields.io/badge/Experience-6%2B%20years-5a1427?style=for-the-badge"/>
+  <img height="40" src="https://img.shields.io/badge/Experience-7%2B%20years-5a1427?style=for-the-badge"/>
   <img height="40" src="https://img.shields.io/badge/Preparing-Security%2B%20SY0--701-C8202F?style=for-the-badge&logo=comptia&logoColor=white"/>
   <img height="40" src="https://img.shields.io/badge/Completed-Cisco%20Data%20Analytics-049FD9?style=for-the-badge&logo=cisco&logoColor=white"/>
 </p>
@@ -29,7 +29,7 @@
 
 ## About me
 
-Computer Engineer with **6+ years** in international corporate and technology-driven environments, working on digital workflows, process validation, technical problem-solving, and collaboration with multidisciplinary teams. I also have experience in software development and technology education: web applications, programming, electronics, robotics, and digital systems.
+Computer Engineer with **7+ years** in international corporate and technology-driven environments within the medical device industry, working on digital workflows, process validation, technical problem-solving, and collaboration with multidisciplinary teams. As a Senior Digital Designer at Spark (Envista), I design custom clear aligner treatment plans for complex orthodontic cases and doctors in several countries, where quality and turnaround time are measured daily. The work requires precision, consistency, and attention to risk. I also have experience in software development and technology education: web applications, programming, electronics, robotics, and digital systems.
 
 I recently completed a Cisco data analytics program supported by my employer, and I'm building toward roles that combine engineering judgment, software development, and data-driven methods to improve processes and support better decisions. Cybersecurity stays part of that path, so I approach data, applications, and systems with an understanding of protection and risk.
 
@@ -176,7 +176,7 @@ flowchart LR
 ## Let's connect
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/johan-chan-311682197?utm_source=share_via&utm_content=profile&utm_medium=member_ios"><img height="44" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/johan-chan-311682197"><img height="44" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:johanchanch@gmail.com"><img height="44" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
